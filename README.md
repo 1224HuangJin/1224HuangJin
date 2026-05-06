@@ -2,8 +2,7 @@
 
 ## Contributions
 
-[![GitHub Streak](https://github-readme-streak-stats-git-vercel-1224huangjin.vercel.app?user=1224huangjin&theme=graywhite&date_format=j%2Fn%5B%2FY%5D)](https://github.com/1224HuangJin)
-
+[![GitHub Streak](https://github-readme-streak-stats-eight.vercel.app?user=1224HuangJin&theme=graywhite&date_format=j%2Fn%5B%2FY%5D)](https://github.com/1224HuangJin)
 
 <!--
 **1224HuangJin/1224HuangJin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
