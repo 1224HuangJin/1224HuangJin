@@ -1,5 +1,8 @@
 ## Hi there 👋
 
+## Contributions
+<img src="https://raw.githubusercontent.com/platane/platane/output/github-contribution-grid-snake.svg" alt="Github contribution Grid Snake">
+
 <!--
 **1224HuangJin/1224HuangJin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
